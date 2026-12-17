@@ -7158,10 +7158,10 @@
 {"from":"section:REG-N50:Rev. 5.2.0:-SI-07/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:-SI-07/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:-SI-07/reference","to":"section:REG-N50:Rev. 5.2.0:-SI-07","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:32_CFR_2002/reference","to":"control:MP-08","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:32_CFR_2002/reference","to":"control:PM-17","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:32_CFR_2002/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:32_CFR_2002/reference","to":"section:REG-N50:Rev. 5.2.0:32_CFR_2002","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:41_CFR_201/reference","to":"control:SR-03","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:41_CFR_201/reference","to":"control:SR-05","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:41_CFR_201/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:41_CFR_201/reference","to":"section:REG-N50:Rev. 5.2.0:41_CFR_201","type":"IN_SECTION","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:5_CFR_731/reference","to":"control:PS-02","type":"CITES","properties":{}}
@@ -9442,7 +9442,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:CNSSD_505/reference","to":"control:SR-01","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:CNSSD_505/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:CNSSD_505/reference","to":"section:REG-N50:Rev. 5.2.0:CNSSD_505","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:CNSSI_1253/reference","to":"control:RA-02","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:CNSSI_1253/reference","to":"control:PL-11","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:CNSSI_1253/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:CNSSI_1253/reference","to":"section:REG-N50:Rev. 5.2.0:CNSSI_1253","type":"IN_SECTION","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:CP-01/control","to":"control:CP-01","type":"CITES","properties":{}}
@@ -25785,47 +25785,47 @@
 {"from":"section:REG-N50:Rev. 5.2.0:EO_13636/reference","to":"control:PM-08","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:EO_13636/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:EO_13636/reference","to":"section:REG-N50:Rev. 5.2.0:EO_13636","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:EO_13873/reference","to":"control:SR-03","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:EO_13873/reference","to":"control:PM-30","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:EO_13873/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:EO_13873/reference","to":"section:REG-N50:Rev. 5.2.0:EO_13873","type":"IN_SECTION","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:EVIDACT/reference","to":"control:PM-23","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:EVIDACT/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:EVIDACT/reference","to":"section:REG-N50:Rev. 5.2.0:EVIDACT","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:FASC18/reference","to":"control:SR-03","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:FASC18/reference","to":"control:PM-30","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FASC18/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FASC18/reference","to":"section:REG-N50:Rev. 5.2.0:FASC18","type":"IN_SECTION","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FED_PKI/reference","to":"control:IA-08","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FED_PKI/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FED_PKI/reference","to":"section:REG-N50:Rev. 5.2.0:FED_PKI","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:FIPS_140-3/reference","to":"control:SI-02","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:FIPS_140-3/reference","to":"control:IA-02","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_140-3/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_140-3/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_140-3/reference","to":"section:REG-N50:Rev. 5.2.0:FIPS_140-3","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:FIPS_180-4/reference","to":"control:SI-07","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:FIPS_180-4/reference","to":"control:CM-07","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_180-4/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_180-4/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_180-4/reference","to":"section:REG-N50:Rev. 5.2.0:FIPS_180-4","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:FIPS_186-4/reference","to":"control:SI-02","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:FIPS_186-4/reference","to":"control:SC-20","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_186-4/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_186-4/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_186-4/reference","to":"section:REG-N50:Rev. 5.2.0:FIPS_186-4","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:FIPS_197/reference","to":"control:MA-04","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:FIPS_197/reference","to":"control:SC-08","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_197/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_197/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_197/reference","to":"section:REG-N50:Rev. 5.2.0:FIPS_197","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:FIPS_199/reference","to":"control:SC-32","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:FIPS_199/reference","to":"control:MP-02","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_199/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_199/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_199/reference","to":"section:REG-N50:Rev. 5.2.0:FIPS_199","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:FIPS_200/reference","to":"control:RA-02","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:FIPS_200/reference","to":"control:PL-11","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_200/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_200/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_200/reference","to":"section:REG-N50:Rev. 5.2.0:FIPS_200","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:FIPS_201-2/reference","to":"control:SA-04","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:FIPS_201-2/reference","to":"control:PE-03","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_201-2/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_201-2/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_201-2/reference","to":"section:REG-N50:Rev. 5.2.0:FIPS_201-2","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:FIPS_202/reference","to":"control:SI-07","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:FIPS_202/reference","to":"control:IA-05","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_202/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_202/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:FIPS_202/reference","to":"section:REG-N50:Rev. 5.2.0:FIPS_202","type":"IN_SECTION","properties":{}}
@@ -29494,11 +29494,11 @@
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7539/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7539/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7539/reference","to":"section:REG-N50:Rev. 5.2.0:IR_7539","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:IR_7559/reference","to":"control:IR-07","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:IR_7559/reference","to":"control:IR-04","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7559/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7559/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7559/reference","to":"section:REG-N50:Rev. 5.2.0:IR_7559","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:IR_7622/reference","to":"control:SR-03","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:IR_7622/reference","to":"control:SA-04","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7622/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7622/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7622/reference","to":"section:REG-N50:Rev. 5.2.0:IR_7622","type":"IN_SECTION","properties":{}}
@@ -29510,7 +29510,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7788/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7788/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7788/reference","to":"section:REG-N50:Rev. 5.2.0:IR_7788","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:IR_7817/reference","to":"control:IA-02","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:IR_7817/reference","to":"control:IA-05","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7817/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7817/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7817/reference","to":"section:REG-N50:Rev. 5.2.0:IR_7817","type":"IN_SECTION","properties":{}}
@@ -29518,7 +29518,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7849/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7849/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7849/reference","to":"section:REG-N50:Rev. 5.2.0:IR_7849","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:IR_7870/reference","to":"control:SA-04","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:IR_7870/reference","to":"control:IA-05","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7870/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7870/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7870/reference","to":"section:REG-N50:Rev. 5.2.0:IR_7870","type":"IN_SECTION","properties":{}}
@@ -29530,7 +29530,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7956/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7956/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7956/reference","to":"section:REG-N50:Rev. 5.2.0:IR_7956","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:IR_7966/reference","to":"control:AC-17","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:IR_7966/reference","to":"control:SC-12","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7966/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7966/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_7966/reference","to":"section:REG-N50:Rev. 5.2.0:IR_7966","type":"IN_SECTION","properties":{}}
@@ -29550,7 +29550,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8011-4/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8011-4/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8011-4/reference","to":"section:REG-N50:Rev. 5.2.0:IR_8011-4","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:IR_8023/reference","to":"control:MA-02","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:IR_8023/reference","to":"control:RA-05","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8023/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8023/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8023/reference","to":"section:REG-N50:Rev. 5.2.0:IR_8023","type":"IN_SECTION","properties":{}}
@@ -29558,7 +29558,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8040/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8040/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8040/reference","to":"section:REG-N50:Rev. 5.2.0:IR_8040","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:IR_8062/reference","to":"control:SA-04","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:IR_8062/reference","to":"control:CM-14","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8062/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8062/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8062/reference","to":"section:REG-N50:Rev. 5.2.0:IR_8062","type":"IN_SECTION","properties":{}}
@@ -29566,7 +29566,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8112/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8112/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8112/reference","to":"section:REG-N50:Rev. 5.2.0:IR_8112","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:IR_8179/reference","to":"control:SC-32","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:IR_8179/reference","to":"control:RA-09","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8179/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8179/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:IR_8179/reference","to":"section:REG-N50:Rev. 5.2.0:IR_8179","type":"IN_SECTION","properties":{}}
@@ -29580,13 +29580,13 @@
 {"from":"section:REG-N50:Rev. 5.2.0:ISO_15408-2/reference","to":"control:SA-04","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:ISO_15408-2/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:ISO_15408-2/reference","to":"section:REG-N50:Rev. 5.2.0:ISO_15408-2","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:ISO_15408-3/reference","to":"control:SA-04","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:ISO_15408-3/reference","to":"control:SA-17","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:ISO_15408-3/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:ISO_15408-3/reference","to":"section:REG-N50:Rev. 5.2.0:ISO_15408-3","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:ISO_20243/reference","to":"control:SR-10","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:ISO_20243/reference","to":"control:SR-05","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:ISO_20243/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:ISO_20243/reference","to":"section:REG-N50:Rev. 5.2.0:ISO_20243","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:ISO_27036/reference","to":"control:SR-05","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:ISO_27036/reference","to":"control:PM-30","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:ISO_27036/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:ISO_27036/reference","to":"section:REG-N50:Rev. 5.2.0:ISO_27036","type":"IN_SECTION","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:ISO_29147/reference","to":"control:RA-05","type":"CITES","properties":{}}
@@ -30003,10 +30003,10 @@
 {"from":"section:REG-N50:Rev. 5.2.0:ODNI_NITP/reference","to":"control:PM-12","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:ODNI_NITP/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:ODNI_NITP/reference","to":"section:REG-N50:Rev. 5.2.0:ODNI_NITP","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:OMB_A-108/reference","to":"control:PT-08","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:OMB_A-108/reference","to":"control:PM-27","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_A-108/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_A-108/reference","to":"section:REG-N50:Rev. 5.2.0:OMB_A-108","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:OMB_A-130/reference","to":"control:SI-10","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:OMB_A-130/reference","to":"control:PM-24","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_A-130/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_A-130/reference","to":"section:REG-N50:Rev. 5.2.0:OMB_A-130","type":"IN_SECTION","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_M-03-22/reference","to":"control:RA-08","type":"CITES","properties":{}}
@@ -30015,7 +30015,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_M-08-05/reference","to":"control:SC-06","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_M-08-05/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_M-08-05/reference","to":"section:REG-N50:Rev. 5.2.0:OMB_M-08-05","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:OMB_M-17-06/reference","to":"control:PM-20","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:OMB_M-17-06/reference","to":"control:PM-30","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_M-17-06/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_M-17-06/reference","to":"section:REG-N50:Rev. 5.2.0:OMB_M-17-06","type":"IN_SECTION","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_M-17-12/reference","to":"control:IR-02","type":"CITES","properties":{}}
@@ -30024,7 +30024,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_M-17-25/reference","to":"control:PM-02","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_M-17-25/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_M-17-25/reference","to":"section:REG-N50:Rev. 5.2.0:OMB_M-17-25","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:OMB_M-19-15/reference","to":"control:SI-18","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:OMB_M-19-15/reference","to":"control:PM-22","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_M-19-15/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_M-19-15/reference","to":"section:REG-N50:Rev. 5.2.0:OMB_M-19-15","type":"IN_SECTION","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OMB_M-19-23/reference","to":"control:PM-23","type":"CITES","properties":{}}
@@ -33625,6 +33625,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:OS-sc-36_odp[01]/odp_statement","to":"control:SC-36","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OS-sc-36_odp[01]/odp_statement","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OS-sc-36_odp[01]/odp_statement","to":"section:REG-N50:Rev. 5.2.0:OS-sc-36_odp[01]","type":"IN_SECTION","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:OS-sc-36_odp[02]/odp_statement","to":"control:SC-36","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OS-sc-36_odp[02]/odp_statement","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OS-sc-36_odp[02]/odp_statement","to":"section:REG-N50:Rev. 5.2.0:OS-sc-36_odp[02]","type":"IN_SECTION","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OS-sc-36_odp[03]/odp_statement","to":"control:SC-36","type":"CITES","properties":{}}
@@ -33687,7 +33688,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:OS-sc-41_odp[03]/odp_statement","to":"control:SC-41","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OS-sc-41_odp[03]/odp_statement","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OS-sc-41_odp[03]/odp_statement","to":"section:REG-N50:Rev. 5.2.0:OS-sc-41_odp[03]","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:OS-sc-42(01)_odp/odp_statement","to":"control:SC-42(02)","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:OS-sc-42(01)_odp/odp_statement","to":"control:SC-42(01)","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OS-sc-42(01)_odp/odp_statement","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OS-sc-42(01)_odp/odp_statement","to":"section:REG-N50:Rev. 5.2.0:OS-sc-42(01)_odp","type":"IN_SECTION","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:OS-sc-42(02)_odp/odp_statement","to":"control:SC-42(02)","type":"CITES","properties":{}}
@@ -35110,7 +35111,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:PM-32_ODP/odp","to":"control:PM-32","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:PM-32_ODP/odp","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:PM-32_ODP/odp","to":"section:REG-N50:Rev. 5.2.0:PM-32_ODP","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:PRIVACT/reference","to":"control:PT-08","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:PRIVACT/reference","to":"control:PM-24","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:PRIVACT/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:PRIVACT/reference","to":"section:REG-N50:Rev. 5.2.0:PRIVACT","type":"IN_SECTION","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:PS-01/control","to":"control:PS-01","type":"CITES","properties":{}}
@@ -37002,6 +37003,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SC-36_ODP[01]/odp","to":"control:SC-36","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SC-36_ODP[01]/odp","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SC-36_ODP[01]/odp","to":"section:REG-N50:Rev. 5.2.0:SC-36_ODP[01]","type":"IN_SECTION","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SC-36_ODP[02]/odp","to":"control:SC-36","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SC-36_ODP[02]/odp","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SC-36_ODP[02]/odp","to":"section:REG-N50:Rev. 5.2.0:SC-36_ODP[02]","type":"IN_SECTION","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SC-36_ODP[03]/odp","to":"control:SC-36","type":"CITES","properties":{}}
@@ -37103,7 +37105,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SC-42(01)/control_enhancement","to":"control:SC-42(01)","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SC-42(01)/control_enhancement","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SC-42(01)/control_enhancement","to":"section:REG-N50:Rev. 5.2.0:SC-42(01)","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SC-42(01)_ODP/odp","to":"control:SC-42(02)","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SC-42(01)_ODP/odp","to":"control:SC-42(01)","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SC-42(01)_ODP/odp","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SC-42(01)_ODP/odp","to":"section:REG-N50:Rev. 5.2.0:SC-42(01)_ODP","type":"IN_SECTION","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SC-42(02)/control_enhancement","to":"control:SC-42(02)","type":"CITES","properties":{}}
@@ -38031,11 +38033,11 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-100/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-100/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-100/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-100","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-101/reference","to":"control:AU-06","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-101/reference","to":"control:IR-04","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-101/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-101/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-101/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-101","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-111/reference","to":"control:SC-28","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-111/reference","to":"control:MP-02","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-111/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-111/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-111/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-111","type":"IN_SECTION","properties":{}}
@@ -38055,7 +38057,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-116/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-116/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-116/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-116","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-12/reference","to":"control:SI-01","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-12/reference","to":"control:PS-01","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-12/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-12/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-12/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-12","type":"IN_SECTION","properties":{}}
@@ -38063,7 +38065,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-121/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-121/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-121/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-121","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-124/reference","to":"control:SC-42","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-124/reference","to":"control:AC-19","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-124/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-124/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-124/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-124","type":"IN_SECTION","properties":{}}
@@ -38071,11 +38073,11 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-125B/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-125B/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-125B/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-125B","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-126/reference","to":"control:RA-05","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-126/reference","to":"control:CM-06","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-126/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-126/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-126/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-126","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-128/reference","to":"control:SI-02","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-128/reference","to":"control:CM-09","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-128/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-128/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-128/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-128","type":"IN_SECTION","properties":{}}
@@ -38083,11 +38085,11 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-130/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-130/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-130/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-130","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-137/reference","to":"control:SI-04","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-137/reference","to":"control:CA-01","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-137/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-137/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-137/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-137","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-137A/reference","to":"control:CA-01","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-137A/reference","to":"control:PM-31","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-137A/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-137A/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-137A/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-137A","type":"IN_SECTION","properties":{}}
@@ -38111,19 +38113,19 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-156/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-156/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-156/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-156","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-160-1/reference","to":"control:SC-39","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-160-1/reference","to":"control:PL-10","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-160-1/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-160-1/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-160-1/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-160-1","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-160-2/reference","to":"control:SC-36","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-160-2/reference","to":"control:PL-02","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-160-2/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-160-2/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-160-2/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-160-2","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-161/reference","to":"control:SR-03","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-161/reference","to":"control:SA-09","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-161/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-161/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-161/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-161","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-162/reference","to":"control:AC-02","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-162/reference","to":"control:AC-16","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-162/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-162/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-162/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-162","type":"IN_SECTION","properties":{}}
@@ -38135,7 +38137,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-167/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-167/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-167/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-167","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-171/reference","to":"control:SA-09","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-171/reference","to":"control:PM-17","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-171/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-171/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-171/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-171","type":"IN_SECTION","properties":{}}
@@ -38143,7 +38145,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-172/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-172/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-172/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-172","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-177/reference","to":"control:SI-03","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-177/reference","to":"control:AU-10","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-177/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-177/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-177/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-177","type":"IN_SECTION","properties":{}}
@@ -38151,7 +38153,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-178/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-178/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-178/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-178","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-18/reference","to":"control:CA-02","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-18/reference","to":"control:PL-01","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-18/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-18/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-18/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-18","type":"IN_SECTION","properties":{}}
@@ -38163,11 +38165,11 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-184/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-184/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-184/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-184","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-188/reference","to":"control:SI-19","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-188/reference","to":"control:PM-22","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-188/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-188/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-188/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-188","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-189/reference","to":"control:SC-05","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-189/reference","to":"control:SC-07","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-189/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-189/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-189/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-189","type":"IN_SECTION","properties":{}}
@@ -38179,7 +38181,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-28/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-28/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-28/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-28","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-30/reference","to":"control:SR-03","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-30/reference","to":"control:AT-01","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-30/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-30/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-30/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-30","type":"IN_SECTION","properties":{}}
@@ -38187,7 +38189,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-32/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-32/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-32/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-32","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-34/reference","to":"control:CP-04","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-34/reference","to":"control:SC-47","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-34/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-34/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-34/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-34","type":"IN_SECTION","properties":{}}
@@ -38195,11 +38197,11 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-35/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-35/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-35/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-35","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-37/reference","to":"control:RA-02","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-37/reference","to":"control:SA-04","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-37/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-37/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-37/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-37","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-39/reference","to":"control:SI-02","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-39/reference","to":"control:RA-03","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-39/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-39/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-39/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-39","type":"IN_SECTION","properties":{}}
@@ -38223,7 +38225,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-47/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-47/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-47/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-47","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-50/reference","to":"control:AT-03","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-50/reference","to":"control:IR-02","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-50/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-50/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-50/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-50","type":"IN_SECTION","properties":{}}
@@ -38231,7 +38233,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-52/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-52/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-52/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-52","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-53A/reference","to":"control:SA-11","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-53A/reference","to":"control:RA-05","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-53A/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-53A/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-53A/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-53A","type":"IN_SECTION","properties":{}}
@@ -38243,35 +38245,35 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-55/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-55/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-55/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-55","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-56A/reference","to":"control:SC-28","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-56A/reference","to":"control:MP-04","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-56A/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-56A/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-56A/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-56A","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-56B/reference","to":"control:SC-28","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-56B/reference","to":"control:SC-12","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-56B/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-56B/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-56B/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-56B","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-56C/reference","to":"control:SC-28","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-56C/reference","to":"control:MP-04","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-56C/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-56C/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-56C/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-56C","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-1/reference","to":"control:SC-28","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-1/reference","to":"control:SC-12","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-1/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-1/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-1/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-57-1","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-2/reference","to":"control:SC-28","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-2/reference","to":"control:AC-03","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-2/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-2/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-2/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-57-2","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-3/reference","to":"control:SC-28","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-3/reference","to":"control:SC-12","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-3/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-3/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-57-3/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-57-3","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-60-1/reference","to":"control:RA-02","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-60-1/reference","to":"control:MP-05","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-60-1/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-60-1/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-60-1/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-60-1","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-60-2/reference","to":"control:RA-02","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-60-2/reference","to":"control:SA-08","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-60-2/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-60-2/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-60-2/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-60-2","type":"IN_SECTION","properties":{}}
@@ -38279,7 +38281,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-61/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-61/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-61/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-61","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-63-3/reference","to":"control:PS-07","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-63-3/reference","to":"control:SC-17","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-63-3/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-63-3/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-63-3/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-63-3","type":"IN_SECTION","properties":{}}
@@ -38287,7 +38289,7 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-63A/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-63A/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-63A/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-63A","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-70/reference","to":"control:SI-07","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-70/reference","to":"control:CM-06","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-70/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-70/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-70/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-70","type":"IN_SECTION","properties":{}}
@@ -38295,15 +38297,15 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-73-4/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-73-4/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-73-4/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-73-4","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-76-2/reference","to":"control:IA-01","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-76-2/reference","to":"control:PE-02","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-76-2/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-76-2/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-76-2/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-76-2","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-77/reference","to":"control:SC-07","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-77/reference","to":"control:AC-17","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-77/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-77/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-77/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-77","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-78-4/reference","to":"control:IA-01","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-78-4/reference","to":"control:IA-05","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-78-4/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-78-4/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-78-4/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-78-4","type":"IN_SECTION","properties":{}}
@@ -38311,27 +38313,27 @@
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-79-2/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-79-2/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-79-2/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-79-2","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-81-2/reference","to":"control:SC-20","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-81-2/reference","to":"control:SC-08","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-81-2/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-81-2/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-81-2/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-81-2","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-83/reference","to":"control:SI-03","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-83/reference","to":"control:SI-04","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-83/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-83/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-83/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-83","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-84/reference","to":"control:CP-04","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-84/reference","to":"control:IR-03","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-84/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-84/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-84/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-84","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-86/reference","to":"control:AU-06","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-86/reference","to":"control:IR-04","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-86/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-86/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-86/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-86","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-88/reference","to":"control:MA-03","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-88/reference","to":"control:MP-06","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-88/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-88/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-88/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-88","type":"IN_SECTION","properties":{}}
-{"from":"section:REG-N50:Rev. 5.2.0:SP_800-92/reference","to":"control:SI-04","type":"CITES","properties":{}}
+{"from":"section:REG-N50:Rev. 5.2.0:SP_800-92/reference","to":"control:AU-02","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-92/reference","to":"term:nist","type":"CITES","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-92/reference","to":"document:REG-N50","type":"IN_DOCUMENT","properties":{}}
 {"from":"section:REG-N50:Rev. 5.2.0:SP_800-92/reference","to":"section:REG-N50:Rev. 5.2.0:SP_800-92","type":"IN_SECTION","properties":{}}
